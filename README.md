@@ -2,7 +2,7 @@
 
 Bootcamp SoulCode - Estudante de IA  /  Univesp Oficial - Cursando Bacharelado em Tecnologia da Informação
 
-![Snake animation](https://raw.githubusercontent.com/andreamorimx1-gif/andreamorimx1-gif/output/github-contribution-grid-snake2.svg)
+https://raw.githubusercontent.com/andreamorimx1-gif/andreamorimx1-gif/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg
 
 <div style="display: inline_block"><br>
   <img align="center" alt="andreamorimx1-gif-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
