@@ -1,4 +1,4 @@
-## Hi there 👋
+## Olá, eu sou o André Amorim 👋
 
 <!--
 **andreamorimx1-gif/andreamorimx1-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
