@@ -1,12 +1,10 @@
+
 name: Generate snake game
 
 on:
-  schedule: # execute a cada 12 horas
-    - cron: "0 */12 * * *"
-  workflow_dispatch: # permite rodar manualmente pela aba Actions
-
-permissions:
-  contents: write
+  schedule: # execute every 12 hours
+    - cron: "* */12 * * *"
+  workflow_dispatch:
 
 jobs:
   build:
@@ -27,3 +25,4 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  
