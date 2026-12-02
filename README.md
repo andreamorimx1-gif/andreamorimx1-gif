@@ -21,5 +21,4 @@ Bootcamp SoulCode - Estudante de IA  /  Univesp Oficial - Cursando Bacharelado e
   
 </div>
 
-![snake animation](https://github.com/andreamorimx1-gif/<andreamorimx1-gif/blob/output/github-contribution-grid-snake2.svg)
-
+![Snake animation](https://raw.githubusercontent.com/andreamorimx1-gif/andreamorimx1-gif/output/github-contribution-grid-snake2.svg)
